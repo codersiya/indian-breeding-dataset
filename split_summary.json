@@ -1,0 +1,538 @@
+[
+  {
+    "breed_folder": "Buffalo_BANNI",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Buffalo_BARGUR",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_BHADAWARI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_CHHATTISGARHI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_CHILIKA",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_GOJRI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_JAFFARABADI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_KALAHANDI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_LUITSWAMP",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_MARATHWADI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_MEHSANA",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Buffalo_MURRAH",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_NAGPURI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_NILI_RAVI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_PANDHARPURI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_SURTI",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Buffalo_TODA",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Amritmahal",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Bachaur",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Badri",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Bargur",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Belahi",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Binjharpuri",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Dagri",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Dangi",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Deoni",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Gangatiri",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Gaolao",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Ghumusari",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Gir",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Hallikar",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Hariana",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Himachali_Pahari",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Kangayam",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Kankrej",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Kenkatha",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Khariar",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Kherigarh",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Khillar",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Konkan_Kapila",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Kosali",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Krishna_Valley",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Ladakhi",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Lakhimi",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Malnad_Gidda",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Malvi",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Mewati",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Motu",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Nagori",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Nari",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Nimari",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Ongole",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Poda_Thurpu",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Ponwar",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Pulikulam",
+    "originals": 1,
+    "total_generated": 26,
+    "train": 18,
+    "val": 3,
+    "test": 5
+  },
+  {
+    "breed_folder": "Cattle_Punganur",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Purnea",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Rathi",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Red_Sindhi",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Red_kandhari",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Sahiwal",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Shweta_Kapila",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Siri",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Tharparkar",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Thutho",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Umblachery",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  },
+  {
+    "breed_folder": "Cattle_Vechur",
+    "originals": 2,
+    "total_generated": 52,
+    "train": 36,
+    "val": 7,
+    "test": 9
+  }
+]
